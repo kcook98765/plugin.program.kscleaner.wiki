@@ -7,6 +7,10 @@
 | **Local Kodi (SQLite)** | Open **Database Backups** in KSCleaner. Select the relevant Video, Music, or Textures database. Note the destination shown when it completes. |
 | **Shared MySQL** | Back up the relevant schema on the database server and confirm you can restore it. KSCleaner’s built-in backup is for local SQLite databases. |
 
+![Backup picker listing local video, music and textures databases](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-backup-picker.png)
+
+*Select the local databases you want backed up. The example shows the picker before any backup is started.*
+
 A Textures database backup does not include the actual cached artwork files. Use a separate Kodi profile or filesystem backup if you need those files or other add-on data. For a shared database, coordinate with other clients before changing or restoring it.
 
 ## Choose a maintenance action

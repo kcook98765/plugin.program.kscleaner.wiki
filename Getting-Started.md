@@ -6,6 +6,10 @@
 4. **Back it up.** Follow [Backups and maintenance](Backups-and-Maintenance). Make sure you know where the backup went and which database it covers.
 5. **Start with one table.** Open **Video DB Data Analyzer**, choose a table, then **Analyze Table**. Read the report before choosing any Clean operation. If all you need is a record of what you found, [export a CSV](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Export-to-CSV-File) or save the report rather than applying changes.
 
+![KSCleaner main menu with Video DB Data Analyzer highlighted](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-main-menu.png)
+
+*KSCleaner’s main menu in Kodi 22 Piers RC2. The example uses an empty test library.*
+
 If the add-on cannot open a database, see [Troubleshooting](Troubleshooting) before changing any database files.
 
 [Back to wiki home](Home)

@@ -2,6 +2,10 @@
 
 Open the add-on’s **Settings → General**. Choose the database type separately for video and music. A typical standalone Kodi install uses **Local** (SQLite) for both. If your Kodi library already uses a shared MySQL server, select **MySQL** for the corresponding database. Changing this setting does not migrate a library.
 
+![KSCleaner General settings with database selection mode set to Auto and both databases set to Kodi Local](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-database-auto.png)
+
+*For a local library on Piers, start with Auto and Kodi Local.*
+
 ## Choose the naming mode
 
 | Mode | When to use it |

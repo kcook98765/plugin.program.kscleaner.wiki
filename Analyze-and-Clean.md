@@ -7,6 +7,10 @@
 3. Choose **Analyze Table**. Identify the entries and compare them with what you see in Kodi. Some analyzer paths use temporary working tables; do not assume a read-only database connection is supported.
 4. Use the report or export to record what you found. Choose **Clean** only when you understand which entries that specific action will affect.
 
+![Analyzer menu showing Analyze Table, Analyze / CSV Export, and Analyze / Clean Table](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-analyze-table.png)
+
+*Choose Analyze Table first. Analyze / Clean Table is a different action.*
+
 An orphaned record is a database entry whose expected link no longer exists. A highlighted line calls out a finding; it does not establish that cleaning everything in the report is appropriate. Avoid **Clean All** for a first pass.
 
 ## Duplicate Video Media Analysis

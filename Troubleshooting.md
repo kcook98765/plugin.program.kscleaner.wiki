@@ -4,6 +4,10 @@
 
 **Symptom:** Kodi 22 Piers RC2 uses `MyVideos150.db`, but KSCleaner asks for an older file, such as `MyVideos143.db`.
 
+![KSCleaner startup dialog naming the old MyVideos143.db file](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-stale-filename.png)
+
+*Example startup message reproduced with an old saved filename on Piers RC2.*
+
 With upstream 1.0.10 and 1.0.10a, a previously saved local filename can still take precedence even when **Auto** correctly detects the current database. The field is hidden in Auto mode. This was reproduced on a disposable Kodi 22 RC2 profile; it is one possible cause, not a diagnosis of every startup error.
 
 1. Open **KSCleaner → Settings → General**.
@@ -11,6 +15,10 @@ With upstream 1.0.10 and 1.0.10a, a previously saved local filename can still ta
 3. If the field contains a stale filename, set it to `None`. Do the same for **Local Music Database Name** only if it contains an old filename too.
 4. Set **Kodi Database Selection Mode** back to **Auto**, save, and reopen the add-on.
 5. If the error persists, note the requested filename and whether it appeared immediately or only when opening a specific tool.
+
+![Manual mode reveals the Local Video Database Name field containing MyVideos143.db](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-database-manual.png)
+
+*Manual mode reveals the old filename in this example. Clear it before switching back to Auto.*
 
 Do **not** rename, move or delete a database to make it fit the error message.
 
