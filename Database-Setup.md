@@ -4,15 +4,15 @@ Open the add-on’s **Settings → General**. Choose the database type separatel
 
 ![KSCleaner General settings with database selection mode set to Auto and both databases set to Kodi Local](https://raw.githubusercontent.com/wiki/kcook98765/plugin.program.kscleaner/images/kscleaner-database-auto.png)
 
-*For a local library on Piers, start with Auto and Kodi Local.*
+*Auto is available on Piers builds that provide database detection, including RC2.*
 
 ## Choose the naming mode
 
 | Mode | When to use it |
 | --- | --- |
-| **Auto** | Start here on Kodi 22. KSCleaner asks Kodi which database names it is using. |
-| **Default** | Use the standard database names the add-on knows for that Kodi major version. This is suitable for ordinary Kodi 19–21 local libraries. |
-| **Manual** | Use an explicitly verified name when the normal choice does not match your setup. Verify the active library first; do not pick a file just because it exists. |
+| **Auto** | Use on a Kodi build that supports database detection, such as Piers RC2. KSCleaner can read the names Kodi reports. Check for any saved local filename override before relying on the detected name. |
+| **Default** | Use KSCleaner’s built-in names for the Kodi major version. It does not choose a different filename for each interim build. |
+| **Manual** | Enter a verified filename or schema explicitly. This is the way to target a historical database on an interim Piers build that predates detection. Confirm that you mean to work on that database; an old file in the folder may not be the active library. |
 
 For a standard installation, the expected **local** filenames are:
 
@@ -23,7 +23,7 @@ For a standard installation, the expected **local** filenames are:
 | 21 Omega | MyVideos131.db | MyMusic83.db |
 | 22 Piers RC2 | MyVideos150.db | MyMusic84.db |
 
-Names from development builds can differ. Older files may remain after an upgrade, so the presence of a file does not mean Kodi currently uses it. If Auto still opens an older filename, see the [stale local filename workaround](Troubleshooting#piers-rc2-tries-to-open-an-older-database).
+The table lists built-in defaults, not the database reported by every Kodi build. In particular, the Piers default in 1.0.10 is `MyVideos150.db`; `MyVideos143.db` is not its default. Older interim Kodi builds may lack Auto detection altogether. On a disposable Kodi 21.3 profile, 1.0.10 reset the mode to Default when detection was unavailable. A separately saved local filename can still take precedence, so check the target before running maintenance. If you intend to work on the active RC2 library and KSCleaner names another file, [check the saved local filename](Troubleshooting#piers-rc2-tries-to-open-an-older-database).
 
 ## Shared MySQL library
 
